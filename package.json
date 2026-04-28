@@ -1,0 +1,18 @@
+{
+  "name": "p2-dentista-landing-page",
+  "version": "1.0.0",
+  "description": "Landing page profissional para o Dr. Cardoso - Odontologia Especializada",
+  "main": "index.html",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "landing-page",
+    "dentista",
+    "odontologia",
+    "html",
+    "tailwind"
+  ],
+  "author": "Wesley238",
+  "license": "ISC"
+}
