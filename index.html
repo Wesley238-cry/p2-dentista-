@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Cardoso | Odontologia Especializada</title>
+    <meta name="description" content="Referência em Sorrisos. Odontologia especializada com tecnologia de ponta, conforto e cuidado humanizado. Lentes de contato, implantes e Invisalign.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Outfit', 'sans-serif'],
+                    },
+                    colors: {
+                        greige: {
+                            100: '#e0ddd8',
+                            300: '#beb7af',
+                            500: '#a19b8f',
+                            700: '#757067',
+                        },
+                        sage: {
+                            100: '#d7ded4',
+                            300: '#afbcab',
+                            500: '#869280',
+                            700: '#5f695a',
+                        },
+                        stone: {
+                            50: '#f5f4f2',
+                            100: '#e5e3df',
+                            300: '#d1cdc5',
+                            500: '#a8a296',
+                        },
+                        gold: {
+                            300: '#e8c982',
+                            500: '#d4b46c',
+                            600: '#b89953',
+                        },
+                        dark: '#2a2b2a',
+                    },
+                    boxShadow: {
+                        'soft': '0 10px 40px -10px rgba(0,0,0,0.08)',
+                        'glow': '0 0 20px rgba(212, 180, 108, 0.4)',
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="font-sans text-dark bg-stone-50 antialiased selection:bg-sage-300 selection:text-dark">
+
+    <!-- Header -->
+    <header class="fixed w-full top-0 z-50 transition-all duration-300 backdrop-blur-md bg-stone-50/80 border-b border-stone-100" id="header">
+        <div class="container mx-auto px-6 lg:px-12 py-6 flex justify-between items-center">
+            <a href="#" class="flex items-center gap-2 group">
+                <i class="ph ph-tooth text-3xl text-sage-500 group-hover:text-gold-500 transition-colors"></i>
+                <div class="flex flex-col">
+                    <span class="font-heading font-semibold text-xl leading-none text-dark tracking-wide">Dr. Cardoso</span>
+                    <span class="text-[10px] tracking-widest uppercase text-greige-500 font-medium">Odontologia Especializada</span>
+                </div>
+            </a>
+            
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium">
+                <a href="#servicos" class="text-greige-700 hover:text-sage-500 transition-colors">Tratamentos</a>
+                <a href="#sobre" class="text-greige-700 hover:text-sage-500 transition-colors">O Especialista</a>
+                <a href="#clinica" class="text-greige-700 hover:text-sage-500 transition-colors">A Clínica</a>
+                <a href="#tecnologia" class="text-greige-700 hover:text-sage-500 transition-colors">Tecnologia</a>
+                <a href="#depoimentos" class="text-greige-700 hover:text-sage-500 transition-colors">Pacientes</a>
+            </nav>
+
+            <a href="https://wa.me/5511978494458" target="_blank" class="hidden md:inline-flex items-center gap-2 bg-dark text-stone-50 px-6 py-2.5 rounded-full text-sm font-medium hover:bg-sage-500 transition-colors shadow-soft">
+                <i class="ph ph-whatsapp text-lg"></i>
+                Agendar Avaliação
+            </a>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="md:hidden text-2xl text-dark" id="mobile-menu-btn">
+                <i class="ph ph-list"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative pt-32 pb-20 lg:pt-48 lg:pb-32 overflow-hidden bg-stone-50">
+        <!-- Background Image with Anatomy -->
+        <div class="absolute inset-0 z-0 opacity-50 mix-blend-multiply">
+            <img src="assets/bg_anatomy_full_gold_1777400687680.png" alt="Anatomia Dental" class="w-full h-full object-cover">
+        </div>
+        <!-- Decorative element -->
+        <div class="absolute top-0 right-0 w-1/2 h-full bg-sage-100 rounded-bl-[120px] z-0 opacity-40"></div>
+        
+        <div class="container mx-auto px-6 lg:px-12 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="max-w-xl slide-up">
+                    <span class="inline-block py-1 px-3 rounded-full bg-greige-100 text-greige-700 text-xs font-semibold tracking-wider uppercase mb-6">
+                        Excelência Odontológica
+                    </span>
+                    <h1 class="font-heading text-5xl lg:text-6xl font-semibold leading-tight mb-6 text-dark">
+                        Referência em Sorrisos: Arte & Precisão.
+                    </h1>
+                    <p class="text-lg text-greige-700 mb-10 leading-relaxed">
+                        Eleve sua autoestima com a odontologia especializada do Dr. Cardoso. Tecnologia de ponta, design do sorriso exclusivo e um ambiente pensado para o seu absoluto conforto.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4">
+                        <a href="https://wa.me/5511978494458" class="inline-flex justify-center items-center gap-2 bg-gold-500 text-dark px-8 py-4 rounded-full font-medium hover:bg-gold-600 transition-colors shadow-glow">
+                            Agendar Avaliação
+                            <i class="ph-bold ph-arrow-right"></i>
+                        </a>
+                        <a href="#servicos" class="inline-flex justify-center items-center gap-2 bg-white text-dark border border-stone-300 px-8 py-4 rounded-full font-medium hover:bg-stone-100 transition-colors">
+                            Conheça os Tratamentos
+                        </a>
+                    </div>
+                </div>
+                <div class="relative w-full h-[500px] lg:h-[600px] rounded-3xl overflow-hidden shadow-2xl fade-in group">
+                    <div class="absolute inset-0 bg-dark/10 group-hover:bg-transparent transition-colors duration-500 z-10"></div>
+                    <img src="assets/hero_doctor_clinic_1777397459309.png" alt="Clínica Dr. Cardoso" class="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços Section -->
+    <section id="servicos" class="py-24 bg-white relative">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="text-center max-w-2xl mx-auto mb-16 slide-up">
+                <h2 class="font-heading text-4xl font-semibold text-dark mb-4">Especialidades</h2>
+                <p class="text-greige-700">Abordagens personalizadas utilizando as técnicas mais modernas da odontologia mundial para um resultado natural e duradouro.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-stone-50 rounded-2xl p-8 hover:-translate-y-2 transition-all duration-300 hover:shadow-soft border border-transparent hover:border-sage-100 group">
+                    <div class="w-14 h-14 rounded-full bg-white flex items-center justify-center text-sage-500 text-2xl mb-6 shadow-sm group-hover:scale-110 group-hover:bg-sage-500 group-hover:text-white transition-all">
+                        <i class="ph-fill ph-sparkle"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-semibold text-dark mb-3">Lentes de Contato Dental</h3>
+                    <p class="text-greige-700 text-sm leading-relaxed mb-6">
+                        Transforme forma, cor e alinhamento dos seus dentes com facetas ultrafinas de porcelana. Um sorriso perfeito e harmonioso, planejado digitalmente.
+                    </p>
+                    <a href="#" class="text-gold-600 font-medium text-sm flex items-center gap-1 group-hover:gap-2 transition-all">
+                        Saiba mais <i class="ph-bold ph-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-stone-50 rounded-2xl p-8 hover:-translate-y-2 transition-all duration-300 hover:shadow-soft border border-transparent hover:border-sage-100 group">
+                    <div class="w-14 h-14 rounded-full bg-white flex items-center justify-center text-sage-500 text-2xl mb-6 shadow-sm group-hover:scale-110 group-hover:bg-sage-500 group-hover:text-white transition-all">
+                        <i class="ph-fill ph-anchor"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-semibold text-dark mb-3">Implantes & Reabilitação</h3>
+                    <p class="text-greige-700 text-sm leading-relaxed mb-6">
+                        Recupere a função mastigatória e a estética com implantes de alta tecnologia. Procedimentos seguros, rápidos e com foco absoluto no seu conforto.
+                    </p>
+                    <a href="#" class="text-gold-600 font-medium text-sm flex items-center gap-1 group-hover:gap-2 transition-all">
+                        Saiba mais <i class="ph-bold ph-arrow-right"></i>
+                    </a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-stone-50 rounded-2xl p-8 hover:-translate-y-2 transition-all duration-300 hover:shadow-soft border border-transparent hover:border-sage-100 group">
+                    <div class="w-14 h-14 rounded-full bg-white flex items-center justify-center text-sage-500 text-2xl mb-6 shadow-sm group-hover:scale-110 group-hover:bg-sage-500 group-hover:text-white transition-all">
+                        <i class="ph-fill ph-activity"></i>
+                    </div>
+                    <h3 class="font-heading text-xl font-semibold text-dark mb-3">Invisalign & Ortodontia</h3>
+                    <p class="text-greige-700 text-sm leading-relaxed mb-6">
+                        Alinhe seus dentes de forma discreta e previsível com alinhadores transparentes. Tecnologia moderna para um tratamento mais rápido e confortável.
+                    </p>
+                    <a href="#" class="text-gold-600 font-medium text-sm flex items-center gap-1 group-hover:gap-2 transition-all">
+                        Saiba mais <i class="ph-bold ph-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre Section -->
+    <section id="sobre" class="py-24 bg-stone-100 relative">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="relative max-w-md mx-auto lg:mx-0 fade-in">
+                    <!-- Photo Decorators -->
+                    <div class="absolute -top-6 -left-6 w-24 h-24 bg-gold-300 rounded-full mix-blend-multiply opacity-50 blur-xl"></div>
+                    <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-sage-300 rounded-full mix-blend-multiply opacity-50 blur-xl"></div>
+                    
+                    <div class="relative rounded-3xl overflow-hidden border-8 border-white shadow-xl">
+                        <img src="assets/doctor_surgeon_premium_1777400320931.png" alt="Dr. Cardoso Cirurgião" class="w-full h-auto object-cover hover:scale-105 transition-transform duration-700">
+                    </div>
+                    
+                    <!-- Floating Badge -->
+                    <div class="absolute -right-8 bottom-12 bg-white px-6 py-4 rounded-2xl shadow-soft flex items-center gap-4">
+                        <div class="text-gold-500 text-3xl"><i class="ph-fill ph-certificate"></i></div>
+                        <div>
+                            <p class="font-heading font-bold text-dark">+15 Anos</p>
+                            <p class="text-xs text-greige-500 font-medium uppercase tracking-wider">de Experiência</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="slide-up">
+                    <span class="text-sage-500 font-semibold tracking-wider uppercase text-sm mb-3 block">O Especialista</span>
+                    <h2 class="font-heading text-4xl lg:text-5xl font-semibold text-dark mb-6">Conheça o Dr. Cardoso</h2>
+                    
+                    <div class="space-y-4 text-greige-700 text-base leading-relaxed mb-8">
+                        <p>
+                            A paixão por transformar vidas através do sorriso é o que guia a trajetória do Dr. Cardoso. Com uma visão humanizada e focada no bem-estar integral do paciente, ele entende que cada sorriso é único e merece um planejamento exclusivo.
+                        </p>
+                        <p>
+                            <strong>Graduado e Pós-graduado pela prestigiada Universidade de São Paulo (USP)</strong> e com <strong>especialização na Harvard School of Dental Medicine</strong>, o Dr. Cardoso combina técnica refinada, precisão anatômica e o mais alto nível de conhecimento científico mundial.
+                        </p>
+                        <p>
+                            "Meu compromisso não é apenas com a estética, mas com a saúde, a função e a confiança de quem senta na minha cadeira. Acolhimento e tecnologia caminham juntos no nosso protocolo de atendimento."
+                        </p>
+                    </div>
+
+                    <div class="flex gap-4">
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-stone-100 flex-1">
+                            <i class="ph-fill ph-graduation-cap text-gold-500 text-2xl mb-2"></i>
+                            <h4 class="font-heading font-semibold text-dark text-sm">Pós-Graduado</h4>
+                            <p class="text-xs text-greige-500">USP - São Paulo</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border border-stone-100 flex-1">
+                            <i class="ph-fill ph-globe-hemisphere-west text-gold-500 text-2xl mb-2"></i>
+                            <h4 class="font-heading font-semibold text-dark text-sm">Especialização</h4>
+                            <p class="text-xs text-greige-500">Harvard School</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tecnologia e Casos Section -->
+    <section id="tecnologia" class="py-24 bg-dark text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10 bg-[url('data:image/svg+xml,%3Csvg width=\'60\' height=\'60\' viewBox=\'0 0 60 60\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' fill-rule=\'evenodd\'%3E%3Cg fill=\'#ffffff\' fill-opacity=\'1\'%3E%3Cpath d=\'M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')]"></div>
+        
+        <div class="container mx-auto px-6 lg:px-12 relative z-10">
+            <div class="text-center max-w-2xl mx-auto mb-16 slide-up">
+                <span class="text-gold-500 font-semibold tracking-wider uppercase text-sm mb-3 block">Infraestrutura</span>
+                <h2 class="font-heading text-4xl font-semibold mb-4 text-stone-50">Odontologia Digital e Conforto</h2>
+                <p class="text-greige-300">Contamos com um laboratório digital próprio e equipamentos de última geração para garantir precisão milimétrica e procedimentos indolores.</p>
+            </div>
+
+            <div class="grid lg:grid-cols-2 gap-12 items-center mb-16">
+                <!-- Imagens -->
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="rounded-2xl overflow-hidden h-64 shadow-lg group">
+                        <img src="assets/dental_lab_1777396862861.png" alt="Laboratório de Prótese" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                    <div class="rounded-2xl overflow-hidden h-64 shadow-lg mt-8 group">
+                        <img src="assets/perfect_smile_1777396878057.png" alt="Resultado de Tratamento" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    </div>
+                </div>
+
+                <!-- Features -->
+                <div class="space-y-8">
+                    <div class="flex gap-5 items-start">
+                        <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center text-gold-300 text-2xl shrink-0">
+                            <i class="ph ph-scan"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-heading text-xl font-medium mb-2">Escaneamento 3D</h3>
+                            <p class="text-greige-300 text-sm leading-relaxed">Adeus aos moldes desconfortáveis. Mapeamos sua arcada dentária digitalmente com alta precisão e rapidez.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="flex gap-5 items-start">
+                        <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center text-gold-300 text-2xl shrink-0">
+                            <i class="ph ph-first-aid"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-heading text-xl font-medium mb-2">Anestesia Sem Dor</h3>
+                            <p class="text-greige-300 text-sm leading-relaxed">Utilizamos o sistema computadorizado Morpheus, que controla o fluxo da anestesia tornando-a praticamente imperceptível.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex gap-5 items-start">
+                        <div class="w-12 h-12 rounded-xl bg-white/10 flex items-center justify-center text-gold-300 text-2xl shrink-0">
+                            <i class="ph ph-desktop"></i>
+                        </div>
+                        <div>
+                            <h3 class="font-heading text-xl font-medium mb-2">Planejamento Digital do Sorriso</h3>
+                            <p class="text-greige-300 text-sm leading-relaxed">Visualize o resultado final do seu tratamento antes mesmo de iniciá-lo através de simulações fotográficas precisas.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Clínica / Galeria Section -->
+    <section id="clinica" class="py-24 bg-stone-50 relative">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="text-center max-w-2xl mx-auto mb-16 slide-up">
+                <span class="text-sage-500 font-semibold tracking-wider uppercase text-sm mb-3 block">Infraestrutura</span>
+                <h2 class="font-heading text-4xl font-semibold text-dark mb-4">Nosso Espaço</h2>
+                <p class="text-greige-700">Um ambiente pensado em cada detalhe para proporcionar conforto, acolhimento e a melhor experiência do início ao fim.</p>
+            </div>
+
+            <!-- Galeria com Scroll Horizontal (Carrossel) -->
+            <div class="flex overflow-x-auto gap-6 pb-8 snap-x snap-mandatory hide-scrollbar">
+                <div class="relative rounded-2xl overflow-hidden shadow-soft h-72 min-w-[280px] md:min-w-[350px] flex-shrink-0 snap-center group slide-up">
+                    <img src="assets/clinic_reception_1777398123662.png" alt="Recepção" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-dark/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                        <span class="text-white font-heading font-medium text-lg">Recepção Acolhedora</span>
+                    </div>
+                </div>
+                <div class="relative rounded-2xl overflow-hidden shadow-soft h-72 min-w-[280px] md:min-w-[350px] flex-shrink-0 snap-center group slide-up" style="transition-delay: 100ms;">
+                    <img src="assets/consulting_room_1777398138789.png" alt="Consultório" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-dark/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                        <span class="text-white font-heading font-medium text-lg">Consultórios Modernos</span>
+                    </div>
+                </div>
+                <div class="relative rounded-2xl overflow-hidden shadow-soft h-72 min-w-[280px] md:min-w-[350px] flex-shrink-0 snap-center group slide-up" style="transition-delay: 200ms;">
+                    <img src="assets/kids_area_1777398153508.png" alt="Área Kids" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-dark/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                        <span class="text-white font-heading font-medium text-lg">Espaço Kids</span>
+                    </div>
+                </div>
+                <div class="relative rounded-2xl overflow-hidden shadow-soft h-72 min-w-[280px] md:min-w-[350px] flex-shrink-0 snap-center group slide-up" style="transition-delay: 300ms;">
+                    <img src="assets/dental_lab_1777396862861.png" alt="Laboratório" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-dark/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                        <span class="text-white font-heading font-medium text-lg">Laboratório Digital</span>
+                    </div>
+                </div>
+                <div class="relative rounded-2xl overflow-hidden shadow-soft h-72 min-w-[280px] md:min-w-[350px] flex-shrink-0 snap-center group slide-up" style="transition-delay: 400ms;">
+                    <img src="assets/perfect_smile_1777396878057.png" alt="Sorriso" class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700">
+                    <div class="absolute inset-0 bg-gradient-to-t from-dark/70 to-transparent opacity-0 group-hover:opacity-100 transition-opacity flex items-end p-6">
+                        <span class="text-white font-heading font-medium text-lg">Resultados de Excelência</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Depoimentos Section -->
+    <section id="depoimentos" class="py-24 bg-white relative">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="text-center max-w-2xl mx-auto mb-16 slide-up">
+                <h2 class="font-heading text-4xl font-semibold text-dark mb-4">Sorrisos Transformados</h2>
+                <p class="text-greige-700">A maior recompensa do nosso trabalho é a confiança renovada de nossos pacientes.</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Testimonial 1 -->
+                <div class="bg-stone-50 p-8 rounded-2xl relative">
+                    <i class="ph-fill ph-quotes text-4xl text-sage-100 absolute top-6 left-6"></i>
+                    <div class="relative z-10">
+                        <div class="flex text-gold-500 text-sm mb-4">
+                            <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                        </div>
+                        <p class="text-greige-700 text-sm italic mb-6">"Fazer as lentes de contato com o Dr. Cardoso foi a melhor decisão. O ambiente é extremamente acolhedor, a tecnologia me passou muita segurança e o resultado ficou super natural. Voltei a sorrir nas fotos!"</p>
+                        <div class="flex items-center gap-3">
+                            <img src="assets/client_mariana_1777398167536.png" alt="Mariana S." class="w-10 h-10 rounded-full object-cover border-2 border-white shadow-sm">
+                            <div>
+                                <h4 class="font-heading text-dark font-medium text-sm">Mariana S.</h4>
+                                <p class="text-xs text-greige-500">Lentes em Porcelana</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="bg-stone-50 p-8 rounded-2xl relative">
+                    <i class="ph-fill ph-quotes text-4xl text-sage-100 absolute top-6 left-6"></i>
+                    <div class="relative z-10">
+                        <div class="flex text-gold-500 text-sm mb-4">
+                            <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                        </div>
+                        <p class="text-greige-700 text-sm italic mb-6">"Eu tinha muito medo de dentista, mas a técnica de anestesia sem dor é real. Coloquei meus implantes com muito conforto. O Dr. e sua equipe são fantásticos, humanos e muito profissionais."</p>
+                        <div class="flex items-center gap-3">
+                            <img src="assets/client_roberto_1777398183353.png" alt="Roberto A." class="w-10 h-10 rounded-full object-cover border-2 border-white shadow-sm">
+                            <div>
+                                <h4 class="font-heading text-dark font-medium text-sm">Roberto A.</h4>
+                                <p class="text-xs text-greige-500">Implantes</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="bg-stone-50 p-8 rounded-2xl relative">
+                    <i class="ph-fill ph-quotes text-4xl text-sage-100 absolute top-6 left-6"></i>
+                    <div class="relative z-10">
+                        <div class="flex text-gold-500 text-sm mb-4">
+                            <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                        </div>
+                        <p class="text-greige-700 text-sm italic mb-6">"Uso Invisalign acompanhada pelo Dr. Cardoso e a evolução é impressionante. O escaneamento 3D no começo já me mostrou como ficaria. Clínica impecável, limpa e com um cheirinho de spa!"</p>
+                        <div class="flex items-center gap-3">
+                            <img src="assets/client_juliana_1777398194865.png" alt="Juliana P." class="w-10 h-10 rounded-full object-cover border-2 border-white shadow-sm">
+                            <div>
+                                <h4 class="font-heading text-dark font-medium text-sm">Juliana P.</h4>
+                                <p class="text-xs text-greige-500">Invisalign</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-stone-100 pt-16 pb-8 border-t-4 border-gold-500">
+        <div class="container mx-auto px-6 lg:px-12">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <!-- Brand -->
+                <div class="col-span-1 md:col-span-2">
+                    <a href="#" class="flex items-center gap-2 mb-6">
+                        <i class="ph ph-tooth text-3xl text-gold-500"></i>
+                        <div class="flex flex-col">
+                            <span class="font-heading font-semibold text-xl leading-none text-white tracking-wide">Dr. Cardoso</span>
+                            <span class="text-[10px] tracking-widest uppercase text-greige-300 font-medium">Odontologia Especializada</span>
+                        </div>
+                    </a>
+                    <p class="text-sm text-greige-300 leading-relaxed max-w-sm mb-6">
+                        Elevando o padrão da odontologia estética e funcional. Seu sorriso merece a assinatura de um especialista dedicado à perfeição.
+                    </p>
+                    <p class="text-xs text-greige-500 font-medium">Resp. Técnico: Dr. Nome Sobrenome Cardoso - CRO-SP 12345</p>
+                </div>
+
+                <!-- Contato -->
+                <div>
+                    <h4 class="font-heading text-lg font-medium text-white mb-6">Contato</h4>
+                    <ul class="space-y-4 text-sm text-greige-300">
+                        <li class="flex items-start gap-3">
+                            <i class="ph-fill ph-map-pin text-gold-500 mt-1"></i>
+                            <span>Av. Paulista, 1000 - Conj. 123<br>Jardins, São Paulo - SP</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="ph-fill ph-whatsapp-logo text-gold-500"></i>
+                            <a href="https://wa.me/5511978494458" class="hover:text-white transition-colors">(11) 97849-4458</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="ph-fill ph-phone text-gold-500"></i>
+                            <a href="tel:+551130000000" class="hover:text-white transition-colors">(11) 3000-0000</a>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="ph-fill ph-envelope text-gold-500"></i>
+                            <a href="mailto:contato@drcardoso.com.br" class="hover:text-white transition-colors">contato@drcardoso.com.br</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Redes Sociais -->
+                <div>
+                    <h4 class="font-heading text-lg font-medium text-white mb-6">Redes Sociais</h4>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-gold-500 hover:text-dark transition-all">
+                            <i class="ph-fill ph-instagram-logo text-xl"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-gold-500 hover:text-dark transition-all">
+                            <i class="ph-fill ph-facebook-logo text-xl"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white hover:bg-gold-500 hover:text-dark transition-all">
+                            <i class="ph-fill ph-linkedin-logo text-xl"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-greige-500">
+                <p>&copy; 2026 Dr. Cardoso Odontologia Especializada. Todos os direitos reservados.</p>
+                <p>Desenvolvido com excelência.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Mobile Menu Overlay -->
+    <div id="mobile-menu" class="fixed inset-0 bg-dark/95 backdrop-blur-sm z-40 hidden flex-col items-center justify-center gap-8 px-6 text-center transition-opacity opacity-0">
+        <button id="close-menu-btn" class="absolute top-6 right-6 text-white text-3xl">
+            <i class="ph ph-x"></i>
+        </button>
+        <a href="#servicos" class="text-2xl text-white font-heading font-medium hover:text-gold-500 mobile-link">Tratamentos</a>
+        <a href="#sobre" class="text-2xl text-white font-heading font-medium hover:text-gold-500 mobile-link">O Especialista</a>
+        <a href="#clinica" class="text-2xl text-white font-heading font-medium hover:text-gold-500 mobile-link">A Clínica</a>
+        <a href="#tecnologia" class="text-2xl text-white font-heading font-medium hover:text-gold-500 mobile-link">Tecnologia</a>
+        <a href="#depoimentos" class="text-2xl text-white font-heading font-medium hover:text-gold-500 mobile-link">Pacientes</a>
+        <a href="https://wa.me/5511978494458" class="mt-8 inline-flex justify-center items-center gap-2 bg-gold-500 text-dark px-8 py-4 rounded-full font-medium mobile-link">
+            Agendar Avaliação
+        </a>
+    </div>
+
+    <script>
+        // Header scroll effect
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                header.classList.add('shadow-md');
+                header.classList.replace('py-6', 'py-3');
+            } else {
+                header.classList.remove('shadow-md');
+                header.classList.replace('py-3', 'py-6');
+            }
+        });
+
+        // Mobile Menu Logic
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const closeBtn = document.getElementById('close-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        function openMenu() {
+            mobileMenu.classList.remove('hidden');
+            // Timeout to allow display:block to apply before changing opacity
+            setTimeout(() => {
+                mobileMenu.classList.remove('opacity-0');
+            }, 10);
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeMenu() {
+            mobileMenu.classList.add('opacity-0');
+            setTimeout(() => {
+                mobileMenu.classList.add('hidden');
+            }, 300); // match transition duration
+            document.body.style.overflow = 'auto';
+        }
+
+        mobileBtn.addEventListener('click', openMenu);
+        closeBtn.addEventListener('click', closeMenu);
+        mobileLinks.forEach(link => link.addEventListener('click', closeMenu));
+
+        // Intersection Observer for scroll animations
+        const observerOptions = {
+            root: null,
+            rootMargin: '0px',
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.slide-up, .fade-in').forEach((el) => {
+            observer.observe(el);
+        });
+    </script>
+</body>
+</html>
